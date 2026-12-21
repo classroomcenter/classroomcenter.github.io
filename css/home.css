@@ -1,0 +1,47 @@
+.catalog-home { color:#f7f3ff; }
+.catalog-home a { color:#f1eaff; }
+.catalog-home .catalog-hero { display:flex; align-items:center; justify-content:space-between; gap:32px; padding:36px; border:1px solid rgba(220,205,255,.22); border-radius:18px; background:linear-gradient(125deg,rgba(106,65,165,.7),rgba(255,255,255,.075)); box-shadow:0 12px 30px #170e2490; }
+.catalog-hero h1 { font-size:clamp(1.8rem,4vw,2.75rem); margin:0 0 12px; letter-spacing:-.035em; line-height:1.15; }
+.catalog-hero p { color:#e1d7ed; font-size:1rem; margin:0 0 22px; max-width:580px; line-height:1.6; }
+.hero-copy { flex:1; min-width:0; }
+.hero-art { display:flex; align-items:center; justify-content:center; flex:0 0 176px; }
+.hero-art img { border-radius:26px; width:132px; box-shadow:0 10px 26px #160b3266; transform:rotate(-5deg); }
+.catalog-search { display:flex; align-items:center; background:#23172f; border:1px solid #997bb7; border-radius:10px; padding:0 15px; max-width:580px; }
+.catalog-search:focus-within { outline:2px solid #d1baff; }
+.catalog-search .bi { color:#bca7d9; margin-right:12px; }
+.catalog-search input { background:transparent; border:0; color:white; width:100%; padding:13px 0; outline:none; }
+.catalog-search input::placeholder { color:#bfb1cf; }
+.catalog-hero .form-hint { margin:8px 0 0; font-size:.85rem; min-height:1.3em; }
+.catalog-section { margin-top:29px; }
+.section-heading { display:flex; align-items:baseline; justify-content:space-between; gap:12px; margin:0 0 14px; }
+.section-heading h2 { margin:0; font-size:1.35rem; }
+.section-heading a,.section-heading span { font-size:.88rem; color:#d2c4e5; }
+.section-heading a:hover { color:white; text-decoration:underline; }
+.category-chips { display:flex; flex-wrap:wrap; gap:8px; }
+.category-chip { padding:9px 14px; border:1px solid #665276; background:#392943; border-radius:8px; font-size:.9rem; }
+.category-chip:hover { color:#fff; border-color:#af83ee; background:#513865; }
+.catalog-grid { display:grid; grid-template-columns:repeat(6,minmax(0,1fr)); gap:14px; }
+.catalog-cell { min-width:0; }
+.catalog-card { display:block; height:100%; background:#372940;border:1px solid #5b4965;border-radius:12px;overflow:hidden; transition:transform .15s,border-color .15s; }
+.catalog-card:hover { transform:translateY(-3px); border-color:#b89bed; color:#fff; }
+.catalog-card:focus-visible,.category-chip:focus-visible { outline:2px solid #d7bdff; outline-offset:3px; }
+.catalog-thumb { aspect-ratio:4/3; display:flex; align-items:center; justify-content:center; background:#47365b; }
+.catalog-thumb img { width:100%; height:100%; object-fit:cover; }
+.catalog-thumb img.thumbnail-fallback { width:54px; height:54px; object-fit:contain; }
+.catalog-name { display:block; padding:10px 11px; font-size:.92rem; line-height:1.3; font-weight:600; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+.catalog-info { padding:24px; margin-top:32px; }
+.catalog-info h2 { font-size:1.45rem; margin:24px 0 12px; }
+.catalog-info h2:first-child { margin-top:0; }
+.catalog-info h3 { font-size:1.1rem; margin:16px 0 7px; }
+.catalog-info p,.catalog-info li { color:#e5ddef; font-size:1rem; line-height:1.7; margin:0 0 9px; }
+.catalog-info a { text-decoration:underline; color:#d7bbff; }
+[hidden] { display:none !important; }
+@media(max-width:991px){.catalog-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:767px){.catalog-home .catalog-hero{padding:22px}.hero-art{display:none}.catalog-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.catalog-name{font-size:.8rem;padding:8px}}
+@media(max-width:430px){.catalog-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.section-heading h2{font-size:1.2rem}.category-chip{font-size:.8rem;padding:8px 10px}}
+
+/* Distinct Classroom Center accent, matching the original theme's dark surfaces. */
+.catalog-home .catalog-hero { background:linear-gradient(125deg,rgba(38,127,119,.52),rgba(255,255,255,.075)); }
+.catalog-search:focus-within { outline-color:#8ae1d8; }
+.category-chip:hover { border-color:#83d7cd; }
+.catalog-card:hover { border-color:#83d7cd; }

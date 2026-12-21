@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://classroomcenter.github.io/sitemap.xml
